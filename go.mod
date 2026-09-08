@@ -1,6 +1,6 @@
 module github.com/axeal/dry-cloth
 
-go 1.26
+go 1.26.0
 
 require (
 	github.com/digitalocean/godo v1.195.0
@@ -16,6 +16,6 @@ require (
 	github.com/russross/blackfriday/v2 v2.1.0 // indirect
 	github.com/xrash/smetrics v0.0.0-20250705151800-55b8f293f342 // indirect
 	golang.org/x/oauth2 v0.36.0 // indirect
-	golang.org/x/sys v0.46.0 // indirect
+	golang.org/x/sys v0.48.0 // indirect
 	golang.org/x/time v0.15.0 // indirect
 )
